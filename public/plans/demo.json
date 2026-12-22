@@ -1,0 +1,45 @@
+{
+  "id": "demonstration",
+  "name": "Demonstration only — not the Dumont plan",
+  "units": "m",
+  "source": "Illustrative geometry only. The supplied Dumont.HRV37.-.21-181.pdf was unavailable (HTTP 404); no measurements have been extracted or verified.",
+  "assumptions": [
+    "All dimensions, rooms, openings, fixtures and heights in this example are invented to demonstrate the editor format, not a reconstruction of the source.",
+    "Coordinates are metres, measured in the horizontal X/Z plane; elevations and heights are metres above the ground-floor datum.",
+    "Wall endpoints are centre lines. Rooms are rectangular floor regions; floor and ceiling slabs are illustrative."
+  ],
+  "floors": [
+    {
+      "id": "demo-ground", "name": "Ground floor", "elevation": 0, "ceilingHeight": 2.7,
+      "rooms": [
+        {"id":"demo-living","name":"Living","x":0,"z":0,"width":6,"depth":8},
+        {"id":"demo-kitchen","name":"Kitchen","x":6,"z":0,"width":4,"depth":4},
+        {"id":"demo-bedroom","name":"Bedroom","x":6,"z":4,"width":4,"depth":4}
+      ],
+      "walls": [
+        {"id":"g-north","start":[0,0],"end":[10,0],"thickness":0.16,"height":2.7,"openings":[{"id":"g-window-1","type":"window","offset":1,"width":2,"sill":0.9,"height":1.2},{"id":"g-window-2","type":"window","offset":7,"width":1.5,"sill":0.9,"height":1.2}]},
+        {"id":"g-east","start":[10,0],"end":[10,8],"thickness":0.16,"height":2.7,"openings":[{"id":"g-window-3","type":"window","offset":5,"width":1.5,"sill":0.9,"height":1.2}]},
+        {"id":"g-south","start":[10,8],"end":[0,8],"thickness":0.16,"height":2.7,"openings":[{"id":"g-door-entry","type":"door","offset":7,"width":1,"sill":0,"height":2.1}]},
+        {"id":"g-west","start":[0,8],"end":[0,0],"thickness":0.16,"height":2.7,"openings":[{"id":"g-window-4","type":"window","offset":3,"width":2,"sill":0.9,"height":1.2}]},
+        {"id":"g-middle","start":[6,0],"end":[6,8],"thickness":0.12,"height":2.7,"openings":[{"id":"g-door-kitchen","type":"door","offset":1,"width":1,"sill":0,"height":2.1},{"id":"g-door-bedroom","type":"door","offset":5,"width":0.9,"sill":0,"height":2.1}]},
+        {"id":"g-divider","start":[6,4],"end":[10,4],"thickness":0.12,"height":2.7,"openings":[]}
+      ],
+      "fixtures": [
+        {"id":"demo-sofa","name":"Sofa","kind":"furniture","x":1,"z":4,"width":2.2,"depth":0.9,"height":0.8,"color":"#9d9688"},
+        {"id":"demo-cabinets","name":"Kitchen cabinets","kind":"cabinet","x":6.2,"z":0.3,"width":3.4,"depth":0.6,"height":0.9,"color":"#b9aa91"},
+        {"id":"demo-bed","name":"Bed","kind":"furniture","x":7.2,"z":5.3,"width":1.6,"depth":2,"height":0.5,"color":"#c3c4be"}
+      ]
+    },
+    {
+      "id": "demo-upper", "name": "Upper floor", "elevation": 3.1, "ceilingHeight": 2.5,
+      "rooms": [{"id":"demo-upper-room","name":"Upper room","x":0,"z":0,"width":6,"depth":8}],
+      "walls": [
+        {"id":"u-north","start":[0,0],"end":[6,0],"thickness":0.16,"height":2.5,"openings":[{"id":"u-window","type":"window","offset":2,"width":1.5,"sill":0.9,"height":1.2}]},
+        {"id":"u-east","start":[6,0],"end":[6,8],"thickness":0.16,"height":2.5,"openings":[]},
+        {"id":"u-south","start":[6,8],"end":[0,8],"thickness":0.16,"height":2.5,"openings":[]},
+        {"id":"u-west","start":[0,8],"end":[0,0],"thickness":0.16,"height":2.5,"openings":[]}
+      ],
+      "fixtures": [{"id":"demo-desk","name":"Desk","kind":"furniture","x":1,"z":1,"width":1.5,"depth":0.7,"height":0.75,"color":"#a88e72"}]
+    }
+  ]
+}
