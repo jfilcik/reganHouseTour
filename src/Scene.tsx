@@ -55,7 +55,7 @@ function Controls({ mode, floor, room, height, jump, movement }: { mode: Mode; f
 
   useEffect(() => {
     if (mode !== 'walk') return
-    gl.domElement.tabIndex = 0
+    gl.domElement.setAttribute('tabindex', '0')
     gl.domElement.setAttribute('aria-label', 'Walkthrough view')
     gl.domElement.focus({ preventScroll: true })
     const down = (event: PointerEvent) => { drag.current = { x: event.clientX, y: event.clientY }; gl.domElement.setPointerCapture(event.pointerId) }
